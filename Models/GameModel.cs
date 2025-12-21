@@ -18,6 +18,7 @@ using static System.Net.Mime.MediaTypeNames;
 
 namespace DDTank.Models
 {
+
 	public partial class GameModel : ObservableObject, IDisposable
 	{
 		public int HWND;
@@ -58,7 +59,7 @@ namespace DDTank.Models
 		public Action RoundEndAction { get; set; }
 
         #endregion
-        public Damo DmSoft { get; set; }
+		public Damo DmSoft { get; set; }
 
 		private CancellationTokenSource _cts;
 		private Task _mainLoopTask;
@@ -92,9 +93,9 @@ namespace DDTank.Models
 		private GameStatus _currentStatus = GameStatus.Unknown;
         public GameModel()
         {
-            
+
         }
-        public GameModel(int id)
+		public GameModel(int id)
 		{
 			ID = id;
 			Status = Status.Default;
@@ -314,6 +315,7 @@ namespace DDTank.Models
 		}
 		bool kongwei=false;
 
+
 		private async Task ReadyAsync(CancellationToken token)
 		{
 			int x = -1, y = -1;
@@ -414,7 +416,7 @@ namespace DDTank.Models
 				GoInRoomAction?.Invoke();
 				Log("进入副本!");
 				_currentStatus = GameStatus.GameRoom;
-			}
+		}
 		}
 
 		private async Task SelectFubenAsync(CancellationToken token)
@@ -428,6 +430,7 @@ namespace DDTank.Models
 
 				//获取StageModel
 				GetStage();
+
 				//获取副本所在的位置
 				var pos = GetStagePos(stage);
 

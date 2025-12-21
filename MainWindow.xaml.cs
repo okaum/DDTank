@@ -24,5 +24,7 @@ namespace DDTank
 			this.DataContext = new MainViewModel();
 		}
 
-    }
+
+	
+	}
 }

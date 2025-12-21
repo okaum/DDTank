@@ -53,6 +53,9 @@ namespace DDTank
 		}
 
 
+
+
+
 		void InitTimer()
 		{
 			timer = new DispatcherTimer();

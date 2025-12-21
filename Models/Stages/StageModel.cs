@@ -17,6 +17,18 @@ namespace DDTank.Models.Stages
     /// </summary>
     public class BaseStageModel
     {
+        //键盘对应的ASCII
+        public static Dictionary<char, int> KeyDic = new Dictionary<char, int>()
+            {
+                {'Z', 90},
+                {'X', 88},
+                {'C', 67},
+                {'B', 66},
+                {'1', 49},
+                {'2', 50},
+                {'3', 51},
+                {'4', 52},
+            };
 
         public Damo DmSoft { get; set; }
         public Stage Stage { get; set; }
